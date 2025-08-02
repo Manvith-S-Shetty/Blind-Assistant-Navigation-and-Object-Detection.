@@ -61,7 +61,6 @@ The system employs a dual-model approach:
 | Memory Usage (MB) | 245 | 512 | 380 |
 | Audio Latency (ms) | 150 | 180 | 165 |
 
-![Detection Results](./visualizations/detection_results.png)
 
 ## Explainability / Interpretability
 
@@ -123,7 +122,7 @@ YOLO-R-CNN-Vision-Assistant-for-Visually-Impaired-Navigation/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/YOLO-R-CNN-Vision-Assistant.git
+git clone https://github.com/Aqib121201/YOLO-R-CNN-Vision-Assistant.git
 cd YOLO-R-CNN-Vision-Assistant
 
 # Create virtual environment
