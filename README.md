@@ -183,10 +183,6 @@ pytest tests/test_model_training.py
 - **Latency**: Audio feedback introduces 150-200ms delay
 - **Battery Life**: Continuous camera and processing drain device batteries
 
-## Download Full Report
-
-[📄 Download Full Academic Report](./report/Vision_Assistant_Thesis.pdf)
-
 ## Contributions
 
 - **Model Development**: YOLOv5 and Faster R-CNN implementation
